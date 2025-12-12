@@ -1,0 +1,8 @@
+Start_Time,File_Name,Extracted_Count,Output_Folder,Status
+2025-12-01 11:51:46,Compression_Files\hybrid_complex.zip,5,Extracted_Output\hybrid_complex,SUCCESS
+2025-12-01 11:51:46,Compression_Files\mixed_archives.zip,4,Extracted_Output\mixed_archives,SUCCESS
+2025-12-01 11:51:46,Compression_Files\nested.zip,1,Extracted_Output\nested,SUCCESS
+2025-12-01 11:51:46,Compression_Files\sample.tar,2,Extracted_Output\sample,SUCCESS
+2025-12-01 11:51:46,Compression_Files\sample.tar.gz,1,Extracted_Output\sample.tar,SUCCESS
+2025-12-01 11:51:46,Compression_Files\sample.zip,2,Extracted_Output\sample,SUCCESS
+2025-12-01 11:51:46,Compression_Files\sample_file.csv.gz,1,Extracted_Output\sample_file.csv,SUCCESS
